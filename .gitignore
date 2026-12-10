@@ -1,0 +1,15 @@
+
+*.o
+*.out
+*.exe
+shell
+minishell
+a.out
+
+
+.DS_Store
+.vscode/
+.idea/
+
+*.pdf
+.history
