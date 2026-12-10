@@ -1,4 +1,4 @@
-# AOS Assignment 4 – Mini Version Control System (`mygit`)
+# Mini Version Control System (`mygit`)
 
 A small Git-like version control system written in C++17.
 Objects are stored the same way Git stores them (`<type> <size>\0<content>`, SHA-1 hashed,
